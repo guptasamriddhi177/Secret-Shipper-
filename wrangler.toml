@@ -16,7 +16,7 @@ RETENTION_DAYS = "90"
 [[d1_databases]]
 binding = "DB"
 database_name = "secret-shipper-rsvps"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "8e23a3b0-918a-451e-a569-fa4bed7517ef"
 migrations_dir = "migrations"
 
 [triggers]
