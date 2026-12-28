@@ -82,3 +82,50 @@ h1{font-size:clamp(3rem,12.6vw,5.75rem);margin-bottom:20px}
 }
 @media(max-width:460px){.steps{grid-template-columns:1fr}.steps li,.steps li:nth-child(n+4){grid-column:1}.round{letter-spacing:.06em}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+
+/* New artwork is clipped from the supplied sticker sheets, not displayed as sheets. */
+.paper-sticker{position:absolute;display:block;background-repeat:no-repeat;filter:drop-shadow(0 8px 4px #0009);border-radius:5px;max-width:none}
+.vintage-camera{width:158px;top:3px;left:7%;transform:rotate(-13deg)}
+.vintage-ticket{width:128px;bottom:10px;right:3%;transform:rotate(-11deg)}
+.vintage-garage{width:134px;top:0;right:9%;transform:rotate(13deg)}
+.vintage-record{width:120px;top:265px;right:8%;transform:rotate(-10deg)}
+.vintage-moon{width:91px;bottom:-4px;left:3%;transform:rotate(9deg)}
+.signup{position:relative;display:grid;grid-template-columns:1fr minmax(300px,550px) 1fr;gap:20px;align-items:center;padding:10px 0 64px;scroll-margin-top:24px}
+.signup-card{background:#1b1a20;border:1px solid #484047;border-radius:14px;padding:clamp(22px,4vw,36px);box-shadow:0 12px 40px #0004;min-width:0}
+.signup-card h2{font-size:clamp(1.7rem,3vw,2.45rem);margin:0 0 12px;color:var(--accent)}
+.signup-card .round{margin:0 0 12px}
+.signup-intro{color:var(--muted);margin:0 0 21px}
+fieldset{border:0;margin:0;padding:0;min-width:0;display:grid;gap:10px}
+fieldset>label:not(.check){font-size:.88rem;font-weight:700}
+fieldset input:not([type=checkbox]){width:100%;font:inherit;background:#101014;color:var(--text);padding:13px 14px;border:1px solid #4c454a;border-radius:7px;margin-bottom:7px}
+fieldset input:focus-visible, .privacy summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+fieldset input::placeholder{color:#8d8785}
+fieldset:disabled{opacity:.6}
+.check{display:flex;align-items:flex-start;gap:10px;font-size:.84rem;line-height:1.5;color:var(--muted);margin:5px 0 9px}
+.check input{width:19px;height:19px;flex-shrink:0;margin-top:2px;accent-color:var(--accent)}
+.submit{width:100%;justify-content:center;margin-bottom:5px}
+#rsvp-status{margin:16px 0 5px;font-size:.85rem;min-height:1.3em}
+#rsvp-status[data-kind=success]{color:#b8dc96}
+#rsvp-status[data-kind=error]{color:#ffb4a6}
+.retry{border:0;background:none;color:var(--muted);text-decoration:underline;padding:4px 0;cursor:pointer;font:inherit;font-size:.8rem}
+.privacy{border-top:1px solid var(--line);margin-top:18px;padding-top:13px;font-size:.82rem;color:var(--muted)}
+.privacy summary{cursor:pointer;color:var(--text);font-weight:650}
+.privacy p{margin:10px 0 0}
+.trap{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+.signup-side{min-width:0;height:360px;position:relative}
+.signup-side p{position:absolute;left:8%;bottom:0%;color:var(--muted);font-size:.86rem;max-width:140px}
+.vintage-books{left:4%;top:20px;width:130px;transform:rotate(-13deg)}
+.vintage-piano{right:5%;top:160px;width:143px;transform:rotate(12deg)}
+.vintage-star{right:9%;top:20px;width:108px;transform:rotate(16deg)}
+.vintage-clock{left:10%;top:170px;width:110px;transform:rotate(-11deg)}
+@media(max-width:1050px) and (min-width:761px){.vintage-camera{width:124px}.vintage-ticket{width:110px}.vintage-garage{width:110px}.vintage-record{width:98px}.vintage-moon{width:75px}.signup{grid-template-columns:1fr minmax(300px,490px) 1fr}.signup-side .paper-sticker{width:90px}}
+@media(max-width:760px){.collage .paper-sticker{position:static;width:clamp(43px,15vw,78px);flex:0 0 auto}.collage .vintage-ticket{width:clamp(54px,17vw,90px)}.signup{display:block;padding:0 0 36px}.signup-side{display:none}.signup-card{padding:22px}.signup-card h2{font-size:1.85rem}}
+.vintage-camera{aspect-ratio:220/150;background-image:url("assets/vintage-1.webp");background-size:306.81818% 800.00000%;background-position:3.29670% 1.42857%;}
+.vintage-ticket{aspect-ratio:178/105;background-image:url("assets/vintage-1.webp");background-size:379.21348% 1142.85714%;background-position:1.40845% 62.19178%;}
+.vintage-garage{aspect-ratio:150/165;background-image:url("assets/vintage-2.webp");background-size:450.00000% 727.27273%;background-position:59.42857% 0.00000%;}
+.vintage-record{aspect-ratio:156/155;background-image:url("assets/vintage-3.webp");background-size:432.69231% 774.19355%;background-position:86.31985% 35.78947%;}
+.vintage-moon{aspect-ratio:171/169;background-image:url("assets/vintage-1.webp");background-size:394.73684% 710.05917%;background-position:50.19841% 95.82929%;}
+.vintage-books{aspect-ratio:160/150;background-image:url("assets/vintage-2.webp");background-size:421.87500% 800.00000%;background-position:3.88350% 16.00000%;}
+.vintage-piano{aspect-ratio:148/167;background-image:url("assets/vintage-2.webp");background-size:456.08108% 718.56287%;background-position:2.27704% 0.87125%;}
+.vintage-star{aspect-ratio:93/91;background-image:url("assets/vintage-2.webp");background-size:725.80645% 1318.68132%;background-position:20.44674% 75.29306%;}
+.vintage-clock{aspect-ratio:165/168;background-image:url("assets/vintage-1.webp");background-size:409.09091% 714.28571%;background-position:1.56863% 16.27907%;}

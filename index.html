@@ -7,6 +7,7 @@
   <meta name="description" content="Ship a site. Review a stranger’s. Stay a mystery. Secret Shipper is a two-week anonymous website-building and review round.">
   <title>Secret Shipper — RSVP</title>
   <link rel="stylesheet" href="style.css">
+  <script src="config.js" defer></script>
   <script src="rsvp.js" defer></script>
 </head>
 <body>
@@ -18,27 +19,56 @@
   <main id="main">
     <section class="hero wrap" aria-labelledby="title">
       <div class="collage collage-left" aria-hidden="true">
-        <img class="sticker cassette" src="assets/s0.webp" alt="">
+        <span class="paper-sticker vintage-camera" aria-hidden="true"></span>
         <img class="sticker guitar" src="assets/s1.webp" alt="">
         <img class="sticker camera" src="assets/s2.webp" alt="">
-        <img class="sticker cat" src="assets/s5.webp" alt="">
+        <span class="paper-sticker vintage-ticket" aria-hidden="true"></span>
       </div>
       <div class="hero-copy">
         <p class="round"><span></span> Two-week anonymous build round</p>
         <h1 id="title">Secret<br><em>Shipper.</em></h1>
         <p class="tagline">Ship a site. Review a stranger’s.<br>Stay a mystery.</p>
         <p class="intro">Your website lands on a stranger's desk. Their project lands on yours. You only know each other by code names.</p>
-        <div class="rsvp" id="rsvp">
-          <a class="rsvp-button" id="rsvp-link" hidden>RSVP <span aria-hidden="true">↗</span></a>
-          <button class="rsvp-button" id="rsvp-closed" disabled>RSVP opening soon <span aria-hidden="true">↗</span></button>
-          <p id="rsvp-status">RSVPs aren’t open on this page yet.</p>
+        <div class="rsvp">
+          <a class="rsvp-button" href="#rsvp">RSVP <span aria-hidden="true">↘</span></a>
         </div>
       </div>
       <div class="collage collage-right" aria-hidden="true">
-        <img class="sticker gadget" src="assets/s3.webp" alt="">
+        <span class="paper-sticker vintage-garage" aria-hidden="true"></span>
         <img class="sticker pocket" src="assets/s4.webp" alt="">
-        <img class="sticker garage" src="assets/s6.webp" alt="">
-        <img class="sticker box" src="assets/s7.webp" alt="">
+        <span class="paper-sticker vintage-record" aria-hidden="true"></span>
+        <span class="paper-sticker vintage-moon" aria-hidden="true"></span>
+      </div>
+    </section>
+    <section class="signup wrap" id="rsvp" aria-labelledby="signup-title">
+      <div class="signup-side">
+        <span class="paper-sticker vintage-books"></span>
+        <span class="paper-sticker vintage-piano"></span>
+        <p>One build. One stranger. One secret.</p>
+      </div>
+      <div class="signup-card">
+        <p class="round"><span></span> Secret Shipper RSVP</p>
+        <h2 id="signup-title">Save your spot.</h2>
+        <p class="signup-intro">Pick a code name and leave an email for event coordination.</p>
+        <form id="rsvp-form">
+          <fieldset id="rsvp-fields" disabled>
+            <label for="codename">Code name</label>
+            <input id="codename" name="codename" required maxlength="30" minlength="2" pattern="[A-Za-z0-9][A-Za-z0-9 _\-]{1,29}" autocomplete="off" placeholder="e.g. Ghost-07">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" required maxlength="254" autocomplete="email" placeholder="you@example.com">
+            <div class="trap" aria-hidden="true"><label for="website">Leave this blank</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+            <label for="consent" class="check"><input id="consent" name="consent" type="checkbox" required><span>I agree to the privacy notice below and to being contacted about this event.</span></label>
+            <button class="rsvp-button submit" id="submit-rsvp" type="submit" disabled>RSVP ↗</button>
+          </fieldset>
+          <p id="rsvp-status" role="status" aria-live="polite">Checking registration availability…</p>
+          <button type="button" class="retry" id="retry-status">Check availability again</button>
+        </form>
+        <details class="privacy"><summary>Privacy notice</summary><p>Your code name and email are stored privately for event coordination, not shown to other participants or shared in the public site. Registration records are scheduled for deletion within 90 days. The service uses a short-lived, keyed network identifier to limit spam. Contact the event organizers through the official event channel to request deletion. If you are under 18, check with a parent or guardian before sharing your email. Do not enter your real name, home address, or other private details in the code name.</p></details>
+        <noscript><p>Enable JavaScript to check availability and submit an RSVP.</p></noscript>
+      </div>
+      <div class="signup-side signup-right">
+        <span class="paper-sticker vintage-star"></span>
+        <span class="paper-sticker vintage-clock"></span>
       </div>
     </section>
     <section id="how" class="details wrap" aria-labelledby="how-title">
