@@ -1,0 +1,26 @@
+name = "secret-shipper"
+main = "src/worker.mjs"
+compatibility_date = "2026-12-28"
+workers_dev = true
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = true
+
+[vars]
+RSVP_OPEN = "true"
+ALLOWED_ORIGINS = "https://guptasamriddhi177.github.io"
+RETENTION_DAYS = "90"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "secret-shipper-rsvps"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+[triggers]
+crons = ["0 3 * * *"]
+
+[observability]
+enabled = false
