@@ -1,5 +1,4 @@
-@font-face{font-family:Chango;src:url("assets/chango.woff2") format("woff2");font-display:swap}
-:root{color-scheme:dark;--bg:#101014;--text:#f6eddf;--muted:#b9b2ac;--accent:#f6a05c;--line:#343139;--font:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+:root{color-scheme:dark;--bg:#101014;--text:#f6eddf;--muted:#b9b2ac;--accent:#f6a05c;--line:#343139;--font:"Special Elite","Courier New",monospace;--display:"Luckiest Guy","Special Elite",serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 var(--font)}
@@ -19,7 +18,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--text);outline-offse
 .round{font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:650;margin:0 0 24px}
 .round span{display:inline-block;background:var(--accent);height:7px;width:7px;border-radius:50%;margin-right:5px;vertical-align:2px}
 h1,h2,h3,p{margin-top:0}
-h1,h2{font-family:Chango,var(--font);font-weight:400;line-height:1.02;letter-spacing:-.045em}
+h1,h2{font-family:var(--display);font-weight:400;line-height:1.02;letter-spacing:-.045em}
 h1{font-size:clamp(4rem,7.8vw,7rem);margin:0 0 24px}
 h1 em,h2 em{font-style:normal;color:var(--accent)}
 .tagline{font-size:clamp(1.2rem,2.3vw,1.55rem);line-height:1.35;font-weight:750;letter-spacing:-.025em;margin-bottom:18px}
@@ -120,12 +119,74 @@ fieldset:disabled{opacity:.6}
 .vintage-clock{left:10%;top:170px;width:110px;transform:rotate(-11deg)}
 @media(max-width:1050px) and (min-width:761px){.vintage-camera{width:124px}.vintage-ticket{width:110px}.vintage-garage{width:110px}.vintage-record{width:98px}.vintage-moon{width:75px}.signup{grid-template-columns:1fr minmax(300px,490px) 1fr}.signup-side .paper-sticker{width:90px}}
 @media(max-width:760px){.collage .paper-sticker{position:static;width:clamp(43px,15vw,78px);flex:0 0 auto}.collage .vintage-ticket{width:clamp(54px,17vw,90px)}.signup{display:block;padding:0 0 36px}.signup-side{display:none}.signup-card{padding:22px}.signup-card h2{font-size:1.85rem}}
-.vintage-camera{aspect-ratio:220/150;background-image:url("assets/vintage-1.webp");background-size:306.81818% 800.00000%;background-position:3.29670% 1.42857%;}
-.vintage-ticket{aspect-ratio:178/105;background-image:url("assets/vintage-1.webp");background-size:379.21348% 1142.85714%;background-position:1.40845% 62.19178%;}
-.vintage-garage{aspect-ratio:150/165;background-image:url("assets/vintage-2.webp");background-size:450.00000% 727.27273%;background-position:59.42857% 0.00000%;}
-.vintage-record{aspect-ratio:156/155;background-image:url("assets/vintage-3.webp");background-size:432.69231% 774.19355%;background-position:86.31985% 35.78947%;}
-.vintage-moon{aspect-ratio:171/169;background-image:url("assets/vintage-1.webp");background-size:394.73684% 710.05917%;background-position:50.19841% 95.82929%;}
-.vintage-books{aspect-ratio:160/150;background-image:url("assets/vintage-2.webp");background-size:421.87500% 800.00000%;background-position:3.88350% 16.00000%;}
-.vintage-piano{aspect-ratio:148/167;background-image:url("assets/vintage-2.webp");background-size:456.08108% 718.56287%;background-position:2.27704% 0.87125%;}
-.vintage-star{aspect-ratio:93/91;background-image:url("assets/vintage-2.webp");background-size:725.80645% 1318.68132%;background-position:20.44674% 75.29306%;}
-.vintage-clock{aspect-ratio:165/168;background-image:url("assets/vintage-1.webp");background-size:409.09091% 714.28571%;background-position:1.56863% 16.27907%;}
+
+
+/* Self-hosted typewriter and vintage block display type. */
+@font-face{font-family:"Special Elite";src:url("assets/special-elite.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Luckiest Guy";src:url("assets/luckiest-guy.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+body{font-family:var(--font);line-height:1.65;font-size:17px}
+h1,h2,h3{font-family:var(--display);font-weight:400;letter-spacing:.015em;line-height:1.02;text-transform:uppercase}
+h1{font-size:clamp(4.2rem,9vw,7.8rem);line-height:.88;letter-spacing:.015em}
+.tagline{font-family:var(--font);font-weight:400;letter-spacing:0;line-height:1.5;font-size:clamp(1.13rem,2vw,1.48rem)}
+.intro{font-size:1rem;line-height:1.65;max-width:460px}
+.round,.nav-link,.rsvp-button,.steps li::before,.steps p,.footer,.retry,fieldset>label,.check,.privacy,#rsvp-status,fieldset input{font-family:var(--font);font-weight:400}
+.rsvp-button{font-size:1.2rem;letter-spacing:.03em}
+.steps h3{font-size:1.45rem;letter-spacing:.02em}
+.steps p{font-size:1rem}
+.detail-heading p,.signup-intro{line-height:1.6}
+.signup-card h2{font-size:clamp(2rem,4vw,3.5rem)}
+.signup-card{padding:clamp(22px,4vw,36px)}
+fieldset>label:not(.check){font-size:.95rem;font-weight:400}
+.brand img{border-radius:2px}
+.paper-sticker{background:none;border:0;border-radius:0;filter:drop-shadow(0 5px 2px #000b);position:absolute;display:block;pointer-events:none}
+.paper-sticker::before{content:"";display:block;width:100%;height:100%;background-image:var(--sheet);background-size:var(--crop-size);background-position:var(--crop-pos);background-repeat:no-repeat;clip-path:var(--outline)}
+.vintage-camera{width:168px;top:5px;left:7%;transform:rotate(-13deg)}
+.vintage-guitar{width:245px;top:127px;left:-9px;transform:rotate(-15deg)}
+.vintage-cat{width:105px;top:247px;left:9%;transform:rotate(7deg)}
+.vintage-ticket{width:143px;bottom:3px;right:3%;transform:rotate(-11deg)}
+.vintage-garage{width:135px;top:0;right:7%;transform:rotate(10deg)}
+.vintage-pocket{width:133px;top:153px;right:4%;transform:rotate(14deg)}
+.vintage-record{width:111px;top:284px;right:9%;transform:rotate(-9deg)}
+.vintage-moon{width:84px;bottom:0;left:3%;transform:rotate(9deg)}
+.vintage-books{left:4%;top:34px;width:135px;transform:rotate(-13deg)}
+.vintage-piano{right:4%;top:175px;width:147px;transform:rotate(12deg)}
+.vintage-star{right:9%;top:16px;width:100px;transform:rotate(16deg)}
+.vintage-clock{left:10%;top:167px;width:119px;transform:rotate(-11deg)}
+.sticker-strip .paper-sticker{width:min(100%,105px);max-height:105px;position:static;justify-self:center;transform:rotate(-7deg)}
+.sticker-strip .paper-sticker:nth-child(even){transform:rotate(8deg)}
+@media(max-width:1050px) and (min-width:761px){
+ .vintage-camera{width:120px}.vintage-guitar{width:175px}.vintage-cat{width:85px}.vintage-ticket{width:107px}
+ .vintage-garage{width:107px}.vintage-pocket{width:100px}.vintage-record{width:90px}.vintage-moon{width:68px}
+ .hero h1{font-size:clamp(4rem,8vw,6.25rem)}
+}
+@media(max-width:760px){
+ .hero h1{font-size:clamp(3.2rem,15vw,6.5rem)}
+ .collage{gap:8px;min-height:65px}
+ .collage .paper-sticker{position:static;max-width:27%;width:clamp(43px,15vw,78px);flex:0 0 auto}
+ .collage .vintage-guitar{width:clamp(70px,25vw,130px);max-width:34%}
+ .collage .vintage-ticket{width:clamp(60px,17vw,95px)}
+ .signup-card h2{font-size:2.35rem}
+ .sticker-strip .paper-sticker{width:min(100%,72px);max-height:77px}
+}
+.vintage-camera{aspect-ratio:221/143;--sheet:url("assets/vintage-1.webp");--crop-size:305.429864% 839.160839%;--crop-pos:3.524229% 1.702933%;--outline:polygon(1.81% 96.50%,1.81% 32.87%,5.88% 23.78%,8.60% 14.69%,12.67% 13.29%,28.96% 14.69%,33.94% 8.39%,44.34% 4.90%,56.11% 2.80%,66.52% 8.39%,71.49% 14.69%,79.19% 15.38%,79.19% 11.19%,93.21% 11.19%,97.29% 18.18%,98.64% 93.01%,95.93% 98.60%,4.98% 98.60%);}
+.vintage-guitar{aspect-ratio:523/178;--sheet:url("assets/vintage-3.webp");--crop-size:129.063098% 674.157303%;--crop-pos:100.000000% 20.352250%;--outline:polygon(0.76% 40.45%,1.34% 36.52%,4.78% 35.39%,6.31% 37.64%,10.52% 37.08%,15.87% 42.13%,19.31% 41.01%,64.24% 39.33%,65.58% 34.27%,63.48% 24.72%,59.66% 19.66%,58.89% 12.36%,60.80% 9.55%,63.67% 7.87%,66.73% 7.87%,71.13% 11.24%,75.91% 10.67%,81.84% 3.37%,87.57% 0.56%,91.59% 3.37%,95.22% 10.67%,97.90% 22.47%,99.04% 37.08%,99.04% 55.06%,98.09% 71.35%,95.60% 84.27%,91.97% 93.82%,87.76% 96.63%,82.03% 93.82%,77.63% 88.20%,73.42% 84.83%,67.50% 84.83%,61.76% 90.45%,57.17% 92.70%,53.73% 89.33%,52.39% 83.71%,54.88% 76.97%,59.85% 69.66%,62.33% 61.24%,62.14% 58.43%,18.93% 60.67%,15.68% 64.61%,10.52% 60.67%,8.60% 58.43%,4.78% 56.18%,2.49% 51.12%);}
+.vintage-cat{aspect-ratio:134/143;--sheet:url("assets/vintage-3.webp");--crop-size:503.731343% 839.160839%;--crop-pos:69.500924% 50.047304%;--outline:polygon(2.24% 28.67%,5.22% 13.29%,14.93% 15.38%,22.39% 3.50%,31.34% 2.80%,36.57% 10.49%,49.25% 6.29%,54.48% 2.10%,61.94% 5.59%,66.42% 21.68%,73.13% 35.66%,72.39% 55.24%,81.34% 76.22%,97.01% 81.82%,98.51% 88.11%,77.61% 88.11%,65.67% 96.50%,54.48% 97.90%,45.52% 93.71%,34.33% 97.90%,23.88% 94.41%,17.91% 86.01%,19.40% 78.32%,17.16% 67.13%,5.22% 56.64%,2.24% 42.66%);}
+.vintage-ticket{aspect-ratio:175/105;--sheet:url("assets/vintage-1.webp");--crop-size:385.714286% 1142.857143%;--crop-pos:1.600000% 62.191781%;--outline:polygon(2.29% 5.71%,9.71% 5.71%,11.43% 1.90%,91.43% 2.86%,93.14% 12.38%,97.71% 14.29%,97.14% 30.48%,99.43% 34.29%,97.14% 47.62%,98.86% 56.19%,97.14% 68.57%,98.86% 79.05%,96.00% 90.48%,90.29% 93.33%,90.29% 98.10%,12.00% 96.19%,7.43% 92.38%,3.43% 94.29%,1.14% 87.62%,2.86% 75.24%,1.14% 62.86%,2.86% 48.57%,1.14% 36.19%,2.86% 24.76%);}
+.vintage-garage{aspect-ratio:152/160;--sheet:url("assets/vintage-2.webp");--crop-size:444.078947% 750.000000%;--crop-pos:59.273423% 0.576923%;--outline:polygon(11.84% 6.25%,18.42% 0.62%,78.95% 0.62%,84.87% 5.00%,85.53% 24.38%,93.42% 30.63%,97.37% 38.75%,94.08% 50.62%,98.03% 60.62%,90.13% 73.12%,91.45% 84.38%,84.87% 90.62%,69.74% 95.00%,59.21% 92.50%,46.05% 98.75%,32.24% 96.25%,24.34% 92.50%,13.16% 93.12%,5.26% 86.88%,3.95% 74.38%,9.87% 66.25%,5.92% 57.50%,1.32% 50.62%,3.95% 39.38%,13.16% 31.25%);}
+.vintage-pocket{aspect-ratio:121/127;--sheet:url("assets/vintage-3.webp");--crop-size:557.851240% 944.881890%;--crop-pos:62.093863% 75.023299%;--outline:polygon(4.13% 43.31%,5.79% 26.77%,13.22% 14.96%,23.97% 8.66%,39.67% 1.57%,55.37% 3.15%,74.38% 10.24%,86.78% 23.62%,95.04% 40.16%,98.35% 59.84%,92.56% 76.38%,80.17% 90.55%,65.29% 97.64%,47.93% 98.43%,31.40% 93.70%,16.53% 83.46%,6.61% 66.93%);}
+.vintage-record{aspect-ratio:153/152;--sheet:url("assets/vintage-3.webp");--crop-size:441.176471% 789.473684%;--crop-pos:86.015326% 35.687023%;--outline:ellipse(49% 49% at 50% 50%);}
+.vintage-moon{aspect-ratio:169/167;--sheet:url("assets/vintage-1.webp");--crop-size:399.408284% 718.562874%;--crop-pos:50.395257% 95.837367%;--outline:ellipse(49% 49% at 50% 50%);}
+.vintage-books{aspect-ratio:158/147;--sheet:url("assets/vintage-2.webp");--crop-size:427.215190% 816.326531%;--crop-pos:4.642166% 16.239316%;--outline:polygon(5.70% 2.04%,68.35% 1.36%,77.85% 5.44%,78.48% 13.61%,72.78% 17.69%,81.01% 24.49%,87.34% 27.89%,87.34% 40.14%,84.81% 44.22%,92.41% 48.30%,96.20% 54.42%,94.94% 64.63%,93.04% 66.67%,91.14% 74.83%,92.41% 83.67%,79.75% 87.76%,57.59% 93.88%,32.28% 98.64%,20.25% 92.52%,6.96% 88.44%,6.33% 80.27%,10.13% 75.51%,2.53% 68.71%,4.43% 62.59%,10.13% 57.82%,5.06% 50.34%,6.96% 44.22%,1.90% 37.41%,3.16% 29.93%,9.49% 25.85%,6.33% 19.05%,10.76% 15.65%,6.96% 10.20%);}
+.vintage-piano{aspect-ratio:143/167;--sheet:url("assets/vintage-2.webp");--crop-size:472.027972% 718.562874%;--crop-pos:2.631579% 0.968054%;--outline:polygon(4.20% 22.16%,7.69% 14.97%,17.48% 14.97%,14.69% 6.59%,23.78% 3.59%,42.66% 1.80%,48.25% 10.18%,55.24% 16.17%,81.82% 14.37%,90.91% 18.56%,93.01% 26.95%,91.61% 40.12%,95.80% 56.89%,88.81% 60.48%,97.90% 68.26%,97.90% 77.84%,90.91% 79.04%,82.52% 73.05%,61.54% 73.05%,48.25% 84.43%,47.55% 91.62%,43.36% 96.41%,35.66% 95.81%,35.66% 80.84%,22.38% 74.25%,18.18% 82.04%,11.89% 95.21%,6.99% 96.41%,9.09% 79.64%,7.69% 66.47%,2.80% 56.89%);}
+.vintage-star{aspect-ratio:94/90;--sheet:url("assets/vintage-2.webp");--crop-size:718.085106% 1333.333333%;--crop-pos:21.170396% 75.405405%;--outline:polygon(34.04% 2.22%,50.00% 21.11%,71.28% 13.33%,79.79% 21.11%,79.79% 41.11%,96.81% 55.56%,91.49% 68.89%,72.34% 74.44%,67.02% 95.56%,56.38% 95.56%,42.55% 84.44%,20.21% 95.56%,10.64% 90.00%,14.89% 66.67%,1.06% 51.11%,4.26% 38.89%,23.40% 34.44%);}
+.vintage-clock{aspect-ratio:168/167;--sheet:url("assets/vintage-1.webp");--crop-size:401.785714% 718.562874%;--crop-pos:1.577909% 16.360116%;--outline:ellipse(49% 49% at 50% 50%);}
+.vintage-plant{aspect-ratio:243/145;--sheet:url("assets/vintage-1.webp");--crop-size:277.777778% 827.586207%;--crop-pos:56.250000% 1.706161%;--outline:polygon(0.82% 19.31%,5.35% 7.59%,12.76% 8.28%,16.46% 14.48%,21.40% 1.38%,28.40% 3.45%,33.33% 13.10%,39.51% 4.14%,48.15% 5.52%,54.32% 14.48%,59.26% 12.41%,65.02% 19.31%,69.14% 12.41%,75.72% 17.93%,80.66% 19.31%,87.24% 26.90%,94.65% 24.14%,99.18% 31.03%,98.35% 48.28%,93.83% 55.86%,92.59% 84.14%,88.48% 91.72%,80.66% 97.24%,72.84% 94.48%,69.14% 87.59%,68.72% 55.86%,65.02% 49.66%,60.08% 57.24%,58.85% 86.90%,55.97% 95.17%,49.79% 97.93%,41.56% 94.48%,37.04% 88.97%,35.80% 60.00%,29.63% 55.17%,30.86% 85.52%,27.98% 94.48%,21.40% 99.31%,13.99% 97.24%,9.47% 91.03%,7.41% 59.31%,2.47% 50.34%);}
+.vintage-cassette{aspect-ratio:127/201;--sheet:url("assets/vintage-3.webp");--crop-size:531.496063% 597.014925%;--crop-pos:0.729927% 14.714715%;--outline:polygon(3.94% 1.00%,93.70% 0.50%,98.43% 3.98%,99.21% 95.52%,93.70% 99.00%,4.72% 99.00%,0.79% 96.02%,0.79% 4.48%);}
+.vintage-stamp{aspect-ratio:139/183;--sheet:url("assets/vintage-1.webp");--crop-size:485.611511% 655.737705%;--crop-pos:61.380597% 32.743363%;--outline:polygon(3.60% 1.09%,94.96% 1.09%,97.84% 4.92%,96.40% 96.17%,92.81% 98.36%,5.04% 98.91%,1.44% 96.17%,0.72% 4.37%);}
+.vintage-paint{aspect-ratio:130/176;--sheet:url("assets/vintage-1.webp");--crop-size:519.230769% 681.818182%;--crop-pos:100.000000% 64.941406%;--outline:polygon(71.54% 0.57%,80.77% 3.98%,92.31% 12.50%,97.69% 22.16%,99.23% 33.52%,97.69% 47.16%,90.77% 60.80%,83.85% 76.14%,73.08% 89.77%,60.00% 98.30%,50.77% 98.30%,46.15% 94.32%,52.31% 82.39%,53.85% 73.86%,47.69% 69.32%,35.38% 68.18%,23.85% 64.20%,10.00% 57.39%,3.85% 48.86%,0.77% 37.50%,3.08% 26.14%,13.08% 14.20%,31.54% 6.25%,50.77% 1.70%);}
+.vintage-hourglass{aspect-ratio:90/174;--sheet:url("assets/vintage-2.webp");--crop-size:750.000000% 689.655172%;--crop-pos:33.504274% 22.514620%;--outline:polygon(16.67% 0.57%,84.44% 1.15%,95.56% 5.75%,97.78% 11.49%,91.11% 17.82%,86.67% 38.51%,80.00% 48.28%,87.78% 65.52%,93.33% 77.01%,95.56% 88.51%,88.89% 95.40%,71.11% 98.28%,33.33% 97.70%,12.22% 93.68%,4.44% 88.51%,5.56% 79.31%,14.44% 70.11%,20.00% 58.05%,16.67% 44.25%,11.11% 34.48%,5.56% 20.11%,1.11% 10.92%,6.67% 5.17%);}
+.vintage-car{aspect-ratio:207/90;--sheet:url("assets/vintage-2.webp");--crop-size:326.086957% 1333.333333%;--crop-pos:51.923077% 99.099099%;--outline:polygon(0.97% 70.00%,5.80% 55.56%,13.04% 46.67%,17.39% 37.78%,24.64% 32.22%,33.82% 13.33%,46.38% 5.56%,59.90% 5.56%,69.08% -1.11%,77.29% 5.56%,84.06% 17.78%,90.34% 27.78%,95.65% 42.22%,99.03% 57.78%,96.62% 73.33%,93.72% 80.00%,89.86% 82.22%,85.99% 93.33%,79.71% 97.78%,74.40% 90.00%,68.60% 84.44%,47.83% 91.11%,40.58% 97.78%,33.82% 96.67%,28.50% 90.00%,12.08% 90.00%,4.35% 82.22%);}
+.sticker-strip .vintage-cassette{width:min(100%,58px)}
+.sticker-strip .vintage-hourglass{width:min(100%,49px)}
+.sticker-strip .vintage-stamp{width:min(100%,76px)}
+@media(max-width:760px){.sticker-strip .vintage-cassette{width:min(100%,43px)}.sticker-strip .vintage-hourglass{width:min(100%,39px)}.sticker-strip .vintage-stamp{width:min(100%,56px)}}
